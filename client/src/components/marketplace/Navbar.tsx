@@ -41,39 +41,39 @@ export function Navbar() {
         </div>
 
         {/* Right Actions */}
-        <div className="flex items-center gap-2 md:gap-4">
+        <div className="flex items-center gap-1 md:gap-4">
           <Link href="/marketplace">
-            <Button variant="ghost" className="hidden md:flex">Browse</Button>
+            <Button variant="ghost" className="hidden lg:flex">Browse</Button>
           </Link>
 
           {isLoggedIn ? (
             <>
               <Link href="/seller/create">
-                <Button size="sm" className="hidden sm:flex bg-gradient-to-r from-primary to-secondary hover:opacity-90 border-0 text-white font-bold">
+                <Button size="sm" className="hidden md:flex bg-gradient-to-r from-primary to-secondary hover:opacity-90 border-0 text-white font-bold">
                   <PlusCircle className="mr-2 h-4 w-4" />
                   Sell Account
                 </Button>
               </Link>
 
-              <div className="flex items-center gap-1 sm:gap-2">
+              <div className="flex items-center gap-1">
                 <Link href="/wallet">
-                  <Button variant="ghost" size="icon" className="relative text-muted-foreground hover:text-primary">
+                  <Button variant="ghost" size="icon" className="relative text-muted-foreground hover:text-primary shrink-0">
                     <Wallet className="h-5 w-5" />
                   </Button>
                 </Link>
                 
-                <Button variant="ghost" size="icon" className="relative text-muted-foreground hover:text-primary">
+                <Button variant="ghost" size="icon" className="relative text-muted-foreground hover:text-primary shrink-0">
                   <Bell className="h-5 w-5" />
-                  <span className="absolute top-2 right-2 h-2 w-2 rounded-full bg-primary animate-pulse" />
+                  <span className="absolute top-2 right-2 h-1.5 w-1.5 rounded-full bg-primary animate-pulse" />
                 </Button>
 
                 <DropdownMenu>
                   <DropdownMenuTrigger asChild>
-                    <Button variant="ghost" size="icon" className="rounded-full overflow-hidden border border-border/50">
+                    <Button variant="ghost" size="icon" className="rounded-full overflow-hidden border border-border/50 shrink-0">
                       <img 
                         src="https://api.dicebear.com/7.x/avataaars/svg?seed=Felix" 
                         alt="User" 
-                        className="h-8 w-8"
+                        className="h-7 w-7 md:h-8 md:w-8"
                       />
                     </Button>
                   </DropdownMenuTrigger>

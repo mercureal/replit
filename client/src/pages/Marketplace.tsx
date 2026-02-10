@@ -85,16 +85,19 @@ export function Marketplace() {
       <Navbar />
       
       <div className="container mx-auto px-4 py-8">
-        <div className="flex flex-col md:flex-row gap-8">
+        <div className="flex flex-col lg:flex-row gap-8">
           
           {/* Filters Sidebar */}
-          <aside className="w-full md:w-64 space-y-6 flex-shrink-0">
-            <div className="flex items-center gap-2 mb-2">
-              <Filter className="h-5 w-5 text-primary" />
-              <h2 className="font-bold text-lg">Filters</h2>
+          <aside className="w-full lg:w-64 space-y-6 flex-shrink-0">
+            <div className="flex items-center justify-between lg:justify-start gap-2 mb-2">
+              <div className="flex items-center gap-2">
+                <Filter className="h-5 w-5 text-primary" />
+                <h2 className="font-bold text-lg">Filters</h2>
+              </div>
+              <Button variant="ghost" size="sm" className="lg:hidden">Reset</Button>
             </div>
             
-            <div className="space-y-4 glass-card p-4 rounded-lg">
+            <div className="hidden lg:block space-y-4 glass-card p-4 rounded-lg">
               <div className="space-y-2">
                 <Label>Category</Label>
                 <Select defaultValue="all">

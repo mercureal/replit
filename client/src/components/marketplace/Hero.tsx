@@ -16,50 +16,42 @@ export function Hero() {
         <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
       </div>
 
-      <div className="container mx-auto px-4 py-20 relative z-10 grid md:grid-cols-2 gap-12 items-center">
-        <div className="space-y-6">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs font-bold uppercase tracking-wider animate-in fade-in slide-in-from-left-4 duration-700">
+      <div className="container mx-auto px-4 py-12 md:py-20 relative z-10 grid md:grid-cols-2 gap-8 md:gap-12 items-center">
+        <div className="space-y-6 text-center md:text-left">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-[10px] md:text-xs font-bold uppercase tracking-wider animate-in fade-in slide-in-from-left-4 duration-700 mx-auto md:mx-0">
             <ShieldCheck className="h-3 w-3" /> Secure Escrow Included
           </div>
           
-          <h1 className="text-5xl md:text-7xl font-bold font-display leading-tight animate-in fade-in slide-in-from-bottom-4 duration-700 delay-100">
+          <h1 className="text-4xl md:text-5xl lg:text-7xl font-bold font-display leading-tight animate-in fade-in slide-in-from-bottom-4 duration-700 delay-100">
             Buy & Sell <br />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary via-white to-secondary animate-gradient-x">Digital Assets</span>
           </h1>
           
-          <p className="text-xl text-muted-foreground max-w-lg animate-in fade-in slide-in-from-bottom-4 duration-700 delay-200">
+          <p className="text-base md:text-xl text-muted-foreground max-w-lg mx-auto md:mx-0 animate-in fade-in slide-in-from-bottom-4 duration-700 delay-200">
             The most secure marketplace for gaming accounts, social media handles, and software licenses. Instant delivery via encrypted channels.
           </p>
           
-          <div className="flex flex-wrap gap-4 pt-4 animate-in fade-in slide-in-from-bottom-4 duration-700 delay-300">
+          <div className="flex flex-col sm:flex-row items-center justify-center md:justify-start gap-4 pt-4 animate-in fade-in slide-in-from-bottom-4 duration-700 delay-300">
             <Link href="/marketplace">
-              <Button size="lg" className="bg-primary hover:bg-primary/90 text-background font-bold px-8 h-14 text-lg">
+              <Button size="lg" className="w-full sm:w-auto bg-primary hover:bg-primary/90 text-background font-bold px-8 h-12 md:h-14 text-base md:text-lg">
                 Explore Marketplace
               </Button>
             </Link>
             <Link href="/seller/create">
-              <Button size="lg" variant="outline" className="border-white/10 hover:bg-white/5 h-14 text-lg">
+              <Button size="lg" variant="outline" className="w-full sm:w-auto border-white/10 hover:bg-white/5 h-12 md:h-14 text-base md:text-lg">
                 Start Selling
               </Button>
             </Link>
           </div>
 
-          <div className="flex items-center gap-6 pt-8 text-sm text-muted-foreground animate-in fade-in slide-in-from-bottom-4 duration-700 delay-400">
+          <div className="flex flex-wrap items-center justify-center md:justify-start gap-4 md:gap-6 pt-8 text-xs md:text-sm text-muted-foreground animate-in fade-in slide-in-from-bottom-4 duration-700 delay-400">
             <div className="flex items-center gap-2">
-              <Lock className="h-4 w-4 text-primary" />
+              <Lock className="h-3 w-3 md:h-4 md:w-4 text-primary" />
               <span>Escrow Protection</span>
             </div>
             <div className="flex items-center gap-2">
-              <Zap className="h-4 w-4 text-secondary" />
+              <Zap className="h-3 w-3 md:h-4 md:w-4 text-secondary" />
               <span>Instant Delivery</span>
-            </div>
-            <div className="flex items-center gap-2">
-              <div className="flex -space-x-2">
-                {[1, 2, 3].map((i) => (
-                  <div key={i} className="h-6 w-6 rounded-full bg-white/10 border border-background"></div>
-                ))}
-              </div>
-              <span>10k+ Users</span>
             </div>
           </div>
         </div>

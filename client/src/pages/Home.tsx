@@ -77,13 +77,13 @@ export function Home() {
       </section>
 
       <section className="container mx-auto px-4 py-16 mt-8 border-t border-white/5">
-        <div className="bg-gradient-to-r from-secondary/20 to-primary/20 rounded-3xl p-12 text-center relative overflow-hidden border border-white/10">
+        <div className="bg-gradient-to-r from-secondary/20 to-primary/20 rounded-3xl p-6 md:p-12 text-center relative overflow-hidden border border-white/10">
           <div className="absolute top-0 left-0 w-full h-full bg-[url('/images/hero-abstract.png')] opacity-10 bg-cover bg-center"></div>
           <div className="relative z-10 max-w-2xl mx-auto space-y-6">
-            <h2 className="text-4xl font-bold font-display">Ready to Start Selling?</h2>
-            <p className="text-lg text-muted-foreground">Join thousands of sellers making money from their digital assets. Low fees, secure escrow, and instant payouts.</p>
+            <h2 className="text-3xl md:text-4xl font-bold font-display">Ready to Start Selling?</h2>
+            <p className="text-base md:text-lg text-muted-foreground">Join thousands of sellers making money from their digital assets. Low fees, secure escrow, and instant payouts.</p>
             <Link href="/seller/create">
-              <Button size="lg" className="bg-foreground text-background hover:bg-foreground/90 font-bold px-8">
+              <Button size="lg" className="w-full sm:w-auto bg-foreground text-background hover:bg-foreground/90 font-bold px-8">
                 Become a Seller
               </Button>
             </Link>
